@@ -94,8 +94,7 @@ export default function Home() {
       </header>
 
       <p className='intro'>
-        I build fast, accessible interfaces with React and Next.js. Currently working on product analytics at Sainsbury&apos;s. I also care about
-        design systems and making analytics data actually useful.
+        I build cool stuff. Currently working on product analytics at Sainsbury&apos;s.
       </p>
 
       <section aria-label='Experience'>
