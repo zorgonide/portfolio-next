@@ -26,6 +26,17 @@ const Projects = [
   },
 ];
 
+const Publications = [
+  {
+    title: 'Indoor Walking Navigation Comparing Electrotactile Feedback with Map and Audio',
+    authors: 'Ammar Khurshid and Patrizia Di Campli San Vito',
+    venue: "CHI EA '26: Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems · Article 396",
+    description:
+      'A user study comparing electrotactile feedback with map- and audio-based indoor navigation, finding it feasible but slower than conventional methods.',
+    link: 'https://doi.org/10.1145/3772363.3799075',
+  },
+];
+
 const Education = [
   {
     university: 'University of Glasgow, Scotland',
@@ -126,6 +137,26 @@ export default function Home() {
                   </a>
                 </p>
                 <p className='muted'>{project.description}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section>
+        <h2>Publications</h2>
+        <ul className='rows'>
+          {Publications.map((publication) => (
+            <li key={publication.title}>
+              <span className='muted'>{publication.venue}</span>
+              <div>
+                <p>
+                  <a href={publication.link} target='_blank' rel='noopener noreferrer'>
+                    {publication.title}
+                  </a>
+                </p>
+                <p className='muted'>{publication.authors}</p>
+                <p className='muted'>{publication.description}</p>
               </div>
             </li>
           ))}
